@@ -13,7 +13,7 @@ Software engineer in Accra. I founded [Pumply](https://pumply.co), where drivers
 <a href="https://pumply.co">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/prices-dark.svg">
-    <img src="assets/prices-light.svg" width="100%" alt="Average fuel prices in Ghana, 16–31 Dec 2026: petrol GH₵13.08 a litre (lowest 12.44, Amdaway); diesel GH₵17.23 a litre (lowest 16.59, Goodness Oil).">
+    <img src="assets/prices-light.svg" width="100%" alt="Average fuel prices in Ghana, 1–15 Jan 2027: petrol GH₵12.24 a litre (lowest 12.24, Star Oil); diesel GH₵16.57 a litre (lowest 16.57, Star Oil).">
   </picture>
 </a>
 <!-- prices:end -->

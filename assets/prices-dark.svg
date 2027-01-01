@@ -6,14 +6,14 @@
   </style>
   <rect x="1" y="1" width="878" height="318" rx="20" fill="#151b23" stroke="#3d444d" stroke-width="2"/>
   <text x="40" y="58" class="s" fill="#f0f6fc" font-weight="600">Average fuel prices in Ghana, cedis per litre</text>
-  <text x="840" y="58" class="s" fill="#9198a1" text-anchor="end">16–31 Dec 2026</text>
+  <text x="840" y="58" class="s" fill="#9198a1" text-anchor="end">1–15 Jan 2027</text>
   <path d="M40 84H840M440 108V288" stroke="#3d444d" stroke-width="2"/>
   <circle cx="49" cy="122" r="9" fill="#ff7b72"/>
   <text x="70" y="132" class="m" fill="#f0f6fc">Petrol</text>
-  <text x="35" y="236" class="p" fill="#f0f6fc">13.08</text>
-  <text x="40" y="284" class="s" fill="#9198a1">Lowest 12.44, Amdaway</text>
+  <text x="35" y="236" class="p" fill="#f0f6fc">12.24</text>
+  <text x="40" y="284" class="s" fill="#9198a1">Lowest 12.24, Star Oil</text>
   <circle cx="489" cy="122" r="9" fill="#58a6ff"/>
   <text x="510" y="132" class="m" fill="#f0f6fc">Diesel</text>
-  <text x="475" y="236" class="p" fill="#f0f6fc">17.23</text>
-  <text x="480" y="284" class="s" fill="#9198a1">Lowest 16.59, Goodness Oil</text>
+  <text x="475" y="236" class="p" fill="#f0f6fc">16.57</text>
+  <text x="480" y="284" class="s" fill="#9198a1">Lowest 16.57, Star Oil</text>
 </svg>
